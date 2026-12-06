@@ -8,5 +8,10 @@
   <img src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/3/3a/DiningSectionPosterNew.png/revision/latest?cb=20250808215410" width= "45%" />
 </p>
 
-e.gif' alt='blinkies.cafe | make your own blinkies!'></a>
 
+
+<p align="center">
+  <img src="blinkies/blinkie1.gif" alt="Blinkie 1" />
+  <img src="blinkies/blinkie2.gif" alt="Blinkie 2" />
+  <img src="blinkies/blinkie3.gif" alt="Blinkie 3" />
+</p>
