@@ -5,11 +5,11 @@
 
 
 
-<img src="https://i.pinimg.com/736x/12/a3/51/12a3512507445ede7340d5796eb4f158.jpg" width="156" />
+
 
 <p>
-  <img src="FIRST_IMAGE_LINK" width="48%" />
+  <img src="https://i.pinimg.com/736x/12/a3/51/12a3512507445ede7340d5796eb4f158.jpg" width="48%" />
 </p>
 <p>
-  <img src="SECOND_IMAGE_LINK" width="48%" />
+  <img src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/3/3a/DiningSectionPosterNew.png/revision/latest?cb=20250808215410" width="48%" />
 </p>
