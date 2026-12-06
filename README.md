@@ -11,7 +11,7 @@
 
 
 <p align="center">
-  <img src="blinkies/blinkie1.gif" alt="Blinkie 1" />
+  <img src="https://blinkies.cafe/b/display/0271-chronicmigraines.gif" alt="Blinkie 1" />
   <img src="blinkies/blinkie2.gif" alt="Blinkie 2" />
   <img src="blinkies/blinkie3.gif" alt="Blinkie 3" />
 </p>
