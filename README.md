@@ -12,6 +12,7 @@
 
 <p align="center>
   <img src="https://blinkies.cafe/b/display/0271-chronicmigraines.gif" alt="Blinkie 1" />
+  <p align="center>
   <img src="https://blinkies.cafe/b/display/0270-owmybones.gif" alt="Blinkie 2" />
   <img src="blinkies/blinkie3.gif" alt= "Blinkie 3" />
 
