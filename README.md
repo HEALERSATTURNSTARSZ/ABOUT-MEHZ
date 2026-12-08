@@ -14,3 +14,4 @@
   <img src="https://blinkies.cafe/b/display/0183-pastelpinkwings.gif" /><br>
  <img src="https://blinkies.cafe/b/display/0234-mbavdoublenegativeangeldevil.gif" /><br>
  <img src="https://blinkies.cafe/b/display/0196-browndog.gif" /><br>
+  <img src="https://blinkies.cafe/b/display/0061-pinkcomputer.gif" /><br>
