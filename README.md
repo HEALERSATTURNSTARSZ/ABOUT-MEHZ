@@ -11,5 +11,5 @@
   <img src="https://blinkies.cafe/b/display/0275-stressed.gif" /><br>
  <img src="https://blinkies.cafe/b/display/0266-lovefool.gif" /><br>
 <img src="https://blinkies.cafe" /><br>
-<img src="https://blinkies.cafe/?s=0196-browndog" /><br>
+<img src="https://blinkies.cafe/?s=0196-browndog" />
 </p>
